@@ -1,0 +1,78 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "$uid === auth.uid",
+        ".write": "$uid === auth.uid",
+        "profile": {
+          ".validate": "newData.hasChildren(['displayName', 'email', 'photoURL'])"
+        },
+        "tracks": {
+          "$trackId": {
+            ".validate": "newData.hasChildren(['title', 'thumbnail', 'audioUrl', 'videoId', 'addedAt'])",
+            "title": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 200"
+            },
+            "thumbnail": {
+              ".validate": "newData.isString()"
+            },
+            "audioUrl": {
+              ".validate": "newData.isString() && newData.val().length > 0"
+            },
+            "videoId": {
+              ".validate": "newData.isString() && newData.val().length > 0"
+            },
+            "duration": {
+              ".validate": "newData.isString()"
+            },
+            "addedAt": {
+              ".validate": "newData.isNumber()"
+            }
+          }
+        }
+      }
+    },
+    "songs": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.email === 'lightstarrecord@gmail.com' || auth.token.email === 'mainplatform.nexus@gmail.com')"
+    },
+    "artists": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.email === 'lightstarrecord@gmail.com' || auth.token.email === 'mainplatform.nexus@gmail.com')"
+    },
+    "albums": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.email === 'lightstarrecord@gmail.com' || auth.token.email === 'mainplatform.nexus@gmail.com')"
+    },
+    "carousel": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.email === 'lightstarrecord@gmail.com' || auth.token.email === 'mainplatform.nexus@gmail.com')"
+    },
+    "categories": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.email === 'lightstarrecord@gmail.com' || auth.token.email === 'mainplatform.nexus@gmail.com')"
+    },
+    "tags": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.email === 'lightstarrecord@gmail.com' || auth.token.email === 'mainplatform.nexus@gmail.com')"
+    },
+    "recentlyPlayed": {
+      ".read": true,
+      ".write": "auth != null"
+    },
+    "videos": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.email === 'lightstarrecord@gmail.com' || auth.token.email === 'mainplatform.nexus@gmail.com')"
+    },
+    "featuredAlbum": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.email === 'lightstarrecord@gmail.com' || auth.token.email === 'mainplatform.nexus@gmail.com')"
+    },
+    "admins": {
+      ".read": "auth != null && (auth.token.email === 'lightstarrecord@gmail.com' || auth.token.email === 'mainplatform.nexus@gmail.com')",
+      ".write": false
+    },
+    ".read": false,
+    ".write": false
+  }
+}

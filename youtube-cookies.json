@@ -1,0 +1,42 @@
+[
+  {
+    "name": "__Secure-1PAPISID",
+    "value": "sdvP5J3vJSJHNq01/A_r8LUATXyOu1Z",
+    "domain": ".youtube.com"
+  },
+  {
+    "name": "__Secure-1PAPISID",
+    "value": "sdvP5J3vJSJHNq01/A_r8LUATXyOu1Z",
+    "domain": ".google.com"
+  },
+  {
+    "name": "__Secure-1PSID",
+    "value": "g.a0003QgOEQQrEK3hyhyEjK1A7Hy-8o3lF6HCVlLCc3a9RnH7KS46K9kSFZUYqMjoBEk8W_rtyQACgYKAYcSARESFQHGX2MiffPX0o3wErp6JyqGS5HVJxoVAUF8yKrmpAPCWziqOGFmLPAfG_3b0076",
+    "domain": ".youtube.com"
+  },
+  {
+    "name": "__Secure-1PSID",
+    "value": "g.a0003QgOEQQrEK3hyhyEjK1A7Hy-8o3lF6HCVlLCc3a9RnH7KS46K9kSFZUYqMjoBEk8W_rtyQACgYKAYcSARESFQHGX2MiffPX0o3wErp6JyqGS5HVJxoVAUF8yKrmpAPCWziqOGFmLPAfG_3b0076",
+    "domain": ".google.com"
+  },
+  {
+    "name": "SIDCC",
+    "value": "AKEyXzWP9dwZp6Oupo2JJNjeCNbV4wYsxBtMUALNS0L9smnmYODvckFFwQk-vid3w0mTXuHUby",
+    "domain": ".youtube.com"
+  },
+  {
+    "name": "VISITOR_INFO1_LIVE",
+    "value": "eRtkNag1C4w",
+    "domain": ".youtube.com"
+  },
+  {
+    "name": "VISITOR_PRIVACY_METADATA",
+    "value": "CgJVRxIEGgAgPg%3D%3D",
+    "domain": ".youtube.com"
+  },
+  {
+    "name": "YSC",
+    "value": "88PI5id-jag",
+    "domain": ".youtube.com"
+  }
+]
